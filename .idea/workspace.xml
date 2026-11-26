@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="19694e16-90a5-4923-822b-c2eeea113d5a" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Dart File" />
+      </list>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.1062807593734324E-143" />
+      <entry key="MS500" value="2.5728216370772716E-29" />
+      <entry key="S2" value="9.56190133842627E-8" />
+      <entry key="S5" value="0.0027206749344441763" />
+      <entry key="S10" value="0.09034867865589162" />
+      <entry key="S30" value="1.2134977640128244" />
+      <entry key="S60" value="3.3854695323400277" />
+      <entry key="M2" value="8.107616323125884" />
+      <entry key="M5" value="21.277501446672186" />
+      <entry key="M10" value="33.754109101378376" />
+      <entry key="M15" value="40.28443264316686" />
+      <entry key="M30" value="54.0531975912946" />
+      <entry key="H1" value="86.69943706131627" />
+      <entry key="H2" value="137.38059122957895" />
+      <entry key="H4" value="184.86460694005925" />
+      <entry key="D1" value="244.21954081483435" />
+      <entry key="W1" value="256.81978179043773" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000000049192" />
+      <entry key="S5" value="1.0000644743186469" />
+      <entry key="S10" value="1.017939075003932" />
+      <entry key="S30" value="1.9208253548869383" />
+      <entry key="S60" value="3.953312245891981" />
+      <entry key="M2" value="7.613001661880557" />
+      <entry key="M5" value="15.646491833505836" />
+      <entry key="M10" value="22.644124425843703" />
+      <entry key="M15" value="26.20717977394603" />
+      <entry key="M30" value="32.465909734049376" />
+      <entry key="H1" value="43.88819932872665" />
+      <entry key="H2" value="60.22845023787593" />
+      <entry key="H4" value="75.1195037258236" />
+      <entry key="D1" value="93.4638039948994" />
+      <entry key="W1" value="97.33154754078028" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="5.096972164479788E-5" />
+      <entry key="MS500" value="0.13850404348311576" />
+      <entry key="S2" value="0.6100503158814271" />
+      <entry key="S5" value="0.8229759229990857" />
+      <entry key="S10" value="1.0061361062949472" />
+      <entry key="S30" value="3.0546844318221673" />
+      <entry key="S60" value="7.250797108534179" />
+      <entry key="M2" value="15.625912943469855" />
+      <entry key="M5" value="36.83560207443853" />
+      <entry key="M10" value="56.33198101797379" />
+      <entry key="M15" value="66.44006660096942" />
+      <entry key="M30" value="86.48673408813114" />
+      <entry key="H1" value="130.565090601496" />
+      <entry key="H2" value="197.59310682305235" />
+      <entry key="H4" value="259.9739969637116" />
+      <entry key="D1" value="337.68121576039067" />
+      <entry key="W1" value="354.151011783686" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MHMZxDIdJj8eESyJOBwJGXmO3D" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Dart Command Line App.assignment_4.dart.executor": "Run",
+    "Dart Command Line App.q1.dart.executor": "Run",
+    "Dart Command Line App.q2.dart.executor": "Run",
+    "Dart Command Line App.q3.dart.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "dart.analysis.tool.window.visible": "false",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "show.migrate.to.gradle.popup": "false"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="q1.dart" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/bin/q1.dart" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="19694e16-90a5-4923-822b-c2eeea113d5a" name="Changes" comment="" />
+      <created>1795003100478</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795003100478</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
